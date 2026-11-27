@@ -1,7 +1,7 @@
 {
   "name": "ai-voice-recorder-tco-dataset",
-  "version": "1.1.1",
-  "description": "Open JSON/CSV dataset and zero-dependency 24-month Total Cost of Ownership (TCO) CLI calculator for 2026 AI voice recorders (Plaud, HeyPocket, Omi, HiDock, Notta Memo, Fieldy, Bee, TicNote, OneMira C1).",
+  "version": "1.2.0",
+  "description": "Open JSON/CSV dataset and zero-dependency 24-month Total Cost of Ownership (TCO) CLI calculator for 2026 AI voice recorders (Plaud, HeyPocket, Omi, HiDock, Notta Memo, Fieldy, Bee, TicNote, UMEVO, Philips VoiceTracer, OneMira C1).",
   "type": "module",
   "main": "./src/tco.mjs",
   "bin": {

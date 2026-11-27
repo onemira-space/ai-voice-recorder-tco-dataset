@@ -1,6 +1,6 @@
 # 2026 AI Voice Recorder Specifications & 24-Month TCO Dataset
 
-Open, machine-readable JSON (`data/recorders-2026.json`) and CSV (`data/recorders-2026.csv`) reference dataset + zero-dependency Node.js CLI calculator comparing **hardware price, free monthly transcription allowances, Pro/Unlimited annual plans, local vs. cloud AI processing, raw `.WAV` retention, and MCP/CLI support** across 14+ AI voice recorders.
+Open, machine-readable JSON (`data/recorders-2026.json`) and CSV (`data/recorders-2026.csv`) reference dataset + zero-dependency Node.js CLI calculator comparing **hardware price, free monthly transcription allowances, Pro/Unlimited annual plans, local vs. cloud AI processing, raw `.WAV` retention, and MCP/CLI support** across 16+ AI voice recorders & European AI transcription tools.
 
 
 > **Interactive Web Calculator & Direct CSV/JSON Downloads:** [https://ai-recorder-tco.netlify.app/](https://ai-recorder-tco.netlify.app/) · **CERN Zenodo DOI:** [10.5281/zenodo.24393747](https://doi.org/10.5281/zenodo.24393747)
@@ -36,6 +36,7 @@ npx github:onemira-space/ai-voice-recorder-tco-dataset --minutes 1500 --months 2
 - **[HeyPocket (Pocket AI)](https://onemira.com/compare/heypocket)** · **[Plaud vs Pocket vs Notta Memo](https://onemira.com/blogs/plaud-vs-pocket-ai-vs-notta-memo-vs-onemira-c1-head-to-head)**
 - **[Omi AI Wearable](https://onemira.com/compare/omi)** · **[Fieldy 3](https://onemira.com/compare/fieldy)** · **[Amazon Bee Frontier](https://onemira.com/compare/bee-frontier)** · **[Limitless Pendant Status & Alternatives](https://onemira.com/compare/limitless)**
 - **[HiDock P1 & HiNotes AI](https://onemira.com/compare/hidock-p1)** · **[Mobvoi TicNote](https://onemira.com/compare/ticnote)** · **[SwitchBot AI MindClip](https://onemira.com/compare/switchbot-mindclip)** · **[Anker soundcore Work](https://onemira.com/compare/soundcore-work)**
+- **[UMEVO Note Plus](https://onemira.com/compare/umevo)** · **[Philips VoiceTracer](https://onemira.com/compare/philips-voicetracer)** · **[Dicte.ai (FR RGPD Cloud)](https://onemira.com/compare/dicte-ai)** · **[Noota (FR Meeting AI)](https://onemira.com/compare/noota)**
 - **[AI Voice Recorders Without Subscription](https://onemira.com/ai-voice-recorder-without-subscription)** · **[Voice Recorder for Note-Taking](https://onemira.com/voice-recorder-for-note-taking)**
 
 ### International No-Subscription Buyer Guides
