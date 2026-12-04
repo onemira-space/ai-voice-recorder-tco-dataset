@@ -40,7 +40,7 @@ npx github:onemira-space/ai-voice-recorder-tco-dataset --minutes 1500 --months 2
 - **[AI Voice Recorders Without Subscription](https://onemira.com/ai-voice-recorder-without-subscription)** · **[Voice Recorder for Note-Taking](https://onemira.com/voice-recorder-for-note-taking)**
 
 ### International No-Subscription Buyer Guides
-- [United Kingdom (£0/mo Dictaphones)](https://onemira.com/en-gb/ai-voice-recorder-without-subscription) · [Deutschland (KI-Diktiergerät ohne Abo)](https://onemira.com/de/ai-voice-recorder-without-subscription) · [France (Dictaphone IA sans abonnement)](https://onemira.com/fr/ai-voice-recorder-without-subscription) · [Italia (Registratore vocale AI senza abbonamento)](https://onemira.com/it/ai-voice-recorder-without-subscription) · [España (Grabadora de voz IA sin suscripción)](https://onemira.com/es/ai-voice-recorder-without-subscription)
+- [United Kingdom (£0/mo Dictaphones)](https://onemira.com/ai-voice-recorder-without-subscription) · [Deutschland (KI-Diktiergerät ohne Abo)](https://onemira.com/de/ai-voice-recorder-without-subscription) · [France (Dictaphone IA sans abonnement)](https://onemira.com/fr/ai-voice-recorder-without-subscription) · [Italia (Registratore vocale AI senza abbonamento)](https://onemira.com/it/ai-voice-recorder-without-subscription) · [España (Grabadora de voz IA sin suscripción)](https://onemira.com/es/ai-voice-recorder-without-subscription)
 
 *Plans and prices change; verify each maker's linked official page before ordering.*
 
