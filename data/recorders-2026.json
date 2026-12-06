@@ -1,5 +1,5 @@
 {
-  "dataset_version": "2026.11.27",
+  "dataset_version": "2026.12.06",
   "license": "CC-BY-4.0",
   "note": "Reference US pricing and free allowances verified against official vendor pages. Always check each maker's live page before purchase.",
   "devices": [
@@ -17,7 +17,7 @@
       "local_transcription": true,
       "built_in_local_llm": true,
       "standalone_recording": true,
-      "battery_hours": 30,
+      "battery_hours": 45,
       "mcp_cli": true,
       "raw_wav_option": true,
       "official_url": "https://onemira.com/products/c1",
