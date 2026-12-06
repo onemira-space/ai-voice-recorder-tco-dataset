@@ -1,5 +1,5 @@
 id,name,category,status,hardware_usd,free_monthly_minutes,paid_plan_annual_usd,local_transcription,built_in_local_llm,standalone_recording,battery_hours,mcp_cli,official_url,comparison_url
-onemira-c1,OneMira C1,standalone-hardware,active,84.0,unlimited_local,0.0,True,True,True,30,True,https://onemira.com/products/c1,https://onemira.com/compare
+onemira-c1,OneMira C1,standalone-hardware,active,84.0,unlimited_local,0.0,True,True,True,45,True,https://onemira.com/products/c1,https://onemira.com/compare
 plaud-note,Plaud Note,phone-card-hardware,active,159.0,300,99.99,False,False,True,30,True,https://www.plaud.ai/products/plaud-note-ai-voice-recorder,https://onemira.com/compare/plaud-note
 plaud-note-pro,Plaud Note Pro,phone-card-hardware,active,189.0,300,99.99,False,False,True,30,True,https://www.plaud.ai/products/plaud-note-pro,https://onemira.com/compare/plaud-note-pro
 plaud-notepin-s,Plaud NotePin / NotePin S,wearable-hardware,active,159.0,300,99.99,False,False,True,20,True,https://www.plaud.ai/pages/plaud-notepin-s,https://onemira.com/compare/plaud-notepin
