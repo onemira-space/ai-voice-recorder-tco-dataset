@@ -29,6 +29,19 @@ npx github:onemira-space/ai-voice-recorder-tco-dataset --minutes 900 --months 24
 npx github:onemira-space/ai-voice-recorder-tco-dataset --minutes 1500 --months 24 --local-only
 ```
 
+## Reading a result
+
+The CLI compares the included transcription path first. Optional features can change the cost even when the minutes fit. Start with [a local count of your recording minutes](https://onemira-space.github.io/tools/transcription-minutes/). The calculator can round each file separately, and the exported CSV omits filenames.
+
+| US example checked December 18, 2026 | Device with included transcription | Device plus two full years of Pro |
+| --- | ---: | ---: |
+| [Pocket](https://heypocket.com/pages/home4-pricing) | $99 | $99 + 2 × $239.88 = $578.76 |
+| [Omi](https://www.omi.me/pages/pendant) | $129 | $129 + 2 × $269.91 = $668.82 |
+
+Pocket Free keeps summaries for 30 days. Omi includes unlimited on-phone transcription and 300 premium minutes per month. The Omi example uses its [annual FAQ price](https://www.omi.me/pages/learn-omi-faq). The [help center](https://help.omi.me/en/articles/12058411-understanding-omi-subscriptions) points to the app for the current offer. The two examples exclude trial offsets and taxes. Other rows retain the December 6 snapshot.
+
+A blank or null battery duration means the maker quotes typical days of use. Converting those days to continuous recording hours would be misleading.
+
 ## Covered Recorders & Official Comparison Guides
 
 - **[OneMira C1](https://onemira.com/products/c1)** (`$0/mo` Local AI, Works Standalone, Speaker ID, Zero Cloud) — [Full Comparison Matrix](https://onemira.com/compare)
